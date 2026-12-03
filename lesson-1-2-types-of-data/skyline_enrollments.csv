@@ -1,0 +1,101 @@
+enrollment_id,course_name,enrollment_year,final_grade,hours_studied,completion_status
+ENR-154907,SQL Basics,2022,D,43.18,Completed
+ENR-380679,Python for Beginners,2023,A,23.16,In Progress
+ENR-191421,Intro to Analytics,2022,B,21.19,In Progress
+ENR-906309,Python for Beginners,2024,C,27.23,Completed
+ENR-527023,SQL Basics,2026,A,35.6,Completed
+ENR-379501,Python for Beginners,2026,D,28.24,Completed
+ENR-212931,Statistics 101,2023,B,31.99,In Progress
+ENR-979234,SQL Basics,2024,B,30.66,In Progress
+ENR-140007,Python for Beginners,2025,B,35.24,Completed
+ENR-497540,Python for Beginners,2023,B,29.68,Completed
+ENR-662248,Python for Beginners,2026,D,26.64,In Progress
+ENR-689633,SQL Basics,2025,D,34.19,In Progress
+ENR-448334,Python for Beginners,2023,C,33.33,Completed
+ENR-457352,Intro to Analytics,2023,B,32.71,In Progress
+ENR-993477,Python for Beginners,2022,C,30.8,Completed
+ENR-154422,SQL Basics,2023,B,29.75,Dropped
+ENR-267418,Intro to Analytics,2025,B,35.98,Completed
+ENR-241618,Intro to Analytics,2023,B,35.25,Completed
+ENR-453597,Python for Beginners,2022,C,26.2,In Progress
+ENR-688211,Python for Beginners,2023,D,29.64,In Progress
+ENR-450010,SQL Basics,2024,C,27.49,Completed
+ENR-835775,Tableau Fundamentals,2024,B,33.82,In Progress
+ENR-357072,SQL Basics,2024,C,25.88,In Progress
+ENR-271732,SQL Basics,2023,B,30.39,In Progress
+ENR-101751,SQL Basics,2025,C,20.19,In Progress
+ENR-557468,Python for Beginners,2024,F,34.73,In Progress
+ENR-911165,Python for Beginners,2025,A,35.56,Completed
+ENR-191869,Intro to Analytics,2023,A,23.42,In Progress
+ENR-726628,Python for Beginners,2023,C,36.71,In Progress
+ENR-495936,SQL Basics,2025,C,25.47,In Progress
+ENR-173271,Intro to Analytics,2025,B,31.69,Completed
+ENR-106915,Python for Beginners,2024,D,30.47,In Progress
+ENR-430782,Python for Beginners,2026,B,25.2,In Progress
+ENR-867598,Python for Beginners,2022,B,25.87,Dropped
+ENR-570099,Python for Beginners,2025,F,29.95,Completed
+ENR-206993,Python for Beginners,2024,B,27.33,Completed
+ENR-146019,Python for Beginners,2025,A,35.93,In Progress
+ENR-197270,Tableau Fundamentals,2024,B,22.72,Dropped
+ENR-799545,Statistics 101,2024,B,33.72,Completed
+ENR-249081,Python for Beginners,2025,C,28.38,In Progress
+ENR-232382,SQL Basics,2023,A,27.69,In Progress
+ENR-928450,Intro to Analytics,2025,D,31.31,In Progress
+ENR-122267,Python for Beginners,2023,C,33.33,Completed
+ENR-405976,Python for Beginners,2025,C,31.81,In Progress
+ENR-551556,Tableau Fundamentals,2025,C,32.14,In Progress
+ENR-701261,Python for Beginners,2025,B,30.18,In Progress
+ENR-600090,Python for Beginners,2025,A,27.19,Completed
+ENR-378209,Statistics 101,2022,B,29.82,Completed
+ENR-592089,Python for Beginners,2022,A,44.66,In Progress
+ENR-978536,SQL Basics,2026,C,39.05,Completed
+ENR-138528,Intro to Analytics,2026,B,35.89,In Progress
+ENR-906139,Tableau Fundamentals,2022,C,31.39,Completed
+ENR-419917,SQL Basics,2022,B,33.43,Completed
+ENR-460146,Python for Beginners,2026,B,28.76,In Progress
+ENR-647010,Python for Beginners,2023,D,21.82,In Progress
+ENR-940430,Python for Beginners,2024,A,22.62,In Progress
+ENR-606421,Python for Beginners,2023,A,25.62,Completed
+ENR-316911,SQL Basics,2026,B,28.92,Dropped
+ENR-961166,Tableau Fundamentals,2023,A,40.64,In Progress
+ENR-738480,Python for Beginners,2025,B,27.55,Completed
+ENR-769784,SQL Basics,2026,B,33.14,Completed
+ENR-652678,Python for Beginners,2024,B,28.38,In Progress
+ENR-692250,SQL Basics,2024,B,20.95,In Progress
+ENR-948652,SQL Basics,2026,D,29.11,Completed
+ENR-430577,Tableau Fundamentals,2025,B,21.35,Completed
+ENR-113157,Intro to Analytics,2022,C,21.62,Dropped
+ENR-517582,SQL Basics,2025,A,33.77,Dropped
+ENR-906647,Intro to Analytics,2025,C,34.29,Completed
+ENR-777542,Intro to Analytics,2024,B,31.21,In Progress
+ENR-637659,Python for Beginners,2023,A,12.94,In Progress
+ENR-555487,Intro to Analytics,2023,A,32.57,Completed
+ENR-818103,Tableau Fundamentals,2023,B,33.92,Completed
+ENR-664678,SQL Basics,2024,B,38.44,In Progress
+ENR-769361,SQL Basics,2024,B,30.37,Completed
+ENR-935156,Intro to Analytics,2024,A,32.54,Dropped
+ENR-799041,Python for Beginners,2022,C,19.96,Completed
+ENR-725480,Python for Beginners,2022,B,26.33,In Progress
+ENR-973999,Intro to Analytics,2023,C,30.69,In Progress
+ENR-609751,Intro to Analytics,2025,B,35.83,In Progress
+ENR-645898,SQL Basics,2025,D,34.75,In Progress
+ENR-800941,Python for Beginners,2025,C,31.41,Completed
+ENR-539873,SQL Basics,2023,C,44.93,In Progress
+ENR-492714,Python for Beginners,2025,C,30.76,Completed
+ENR-634843,Python for Beginners,2023,D,26.04,In Progress
+ENR-133388,Statistics 101,2024,D,36.03,Completed
+ENR-988502,Tableau Fundamentals,2026,A,38.97,Dropped
+ENR-890807,Python for Beginners,2023,B,27.87,Completed
+ENR-776804,Intro to Analytics,2022,C,31.14,Completed
+ENR-290279,Python for Beginners,2023,A,30.08,In Progress
+ENR-861085,Python for Beginners,2026,C,24.98,In Progress
+ENR-960031,SQL Basics,2024,B,23.47,Dropped
+ENR-186622,Statistics 101,2022,F,28.87,Dropped
+ENR-610557,Python for Beginners,2023,C,35.19,In Progress
+ENR-790040,SQL Basics,2024,C,28.88,Completed
+ENR-374608,Python for Beginners,2026,B,27.2,In Progress
+ENR-278390,SQL Basics,2026,C,31.97,Completed
+ENR-451168,Intro to Analytics,2026,B,31.04,Completed
+ENR-453282,Python for Beginners,2025,C,23.52,Completed
+ENR-681124,Intro to Analytics,2025,F,20.39,Dropped
+ENR-510195,Python for Beginners,2023,A,38.74,In Progress
