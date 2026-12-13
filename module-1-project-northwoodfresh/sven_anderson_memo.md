@@ -26,7 +26,7 @@ The synthetic dataset was designed to mirror the structure and expected business
 
 Key results include:
 
-- Average Southeast monthly revenue declined from $461371.57 to $362483.83.
+- Average Southeast monthly revenue declined from **$461371.57 to $362483.83**.
 - Estimated effect size: **21.4% revenue decline**.
 - We are 95% Confident that the true mean difference in Southeast revenue b/w Months 7-12 and Months 1-6 is $\approx$ in range of \[$74410.93, $123364.55]
 - Hypothesis test results: **p = \[0.00]**, providing evidence that the observed decline is unlikely to be explained by normal month-to-month variation alone.
