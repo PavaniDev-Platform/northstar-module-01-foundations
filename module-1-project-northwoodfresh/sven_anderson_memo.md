@@ -9,6 +9,18 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 # Memo to Sven Anderson
 
 **To:** Sven Anderson, CFO\
@@ -18,7 +30,7 @@
 
 ## Executive Summary
 
-The prototype analysis indicates that Southeast regional revenue declined materially during the second half of the year. Average monthly revenue decreased from **$461371.57** in Months 1-6 to **$362483.83** in Months 7-12, representing a decline of approximately **21.4%**. The estimated decline was statistically significant, with a 95% confidence interval of $74410.93 **to** $123364.55 and a p-value of 0.00. Based on these results, I recommend prioritizing a full validation of the Southeast trend as soon as production data becomes available from the NorthwoodFresh data warehouse.
+The prototype analysis indicates that Southeast regional revenue declined materially during the second half of the year. Average monthly revenue decreased from **$461371.57** in Months 1-6 to **$362483.83** in Months 7-12, representing a decline of approximately **21.4%**. The estimated decline was statistically significant, with a 95% confidence interval of $74410.93 **to** $123364.55 and a p-value of **less than 0.001**. Based on these results, I recommend prioritizing a full validation of the Southeast trend as soon as production data becomes available from the NorthwoodFresh data warehouse.
 
 ## Findings
 
@@ -29,7 +41,7 @@ Key results include:
 - Average Southeast monthly revenue declined from **$461371.57 to $362483.83**.
 - Estimated effect size: **21.4% revenue decline**.
 - We are 95% Confident that the true mean difference in Southeast revenue b/w Months 7-12 and Months 1-6 is $\approx$ in range of \[$74410.93, $123364.55]
-- Hypothesis test results: **p = \[0.00]**, providing evidence that the observed decline is unlikely to be explained by normal month-to-month variation alone.
+- Hypothesis test results: **p < 0.001**, providing strong statistical evidence that the observed decline is unlikely to be explained by normal month-to-month variation alone.
 
 These findings should be interpreted as a methodological prototype rather than a conclusion about actual NorthwoodFresh Southeast region performance. The analysis has been conducted on synthetic data and has not yet been validated against production revenue records.
 
