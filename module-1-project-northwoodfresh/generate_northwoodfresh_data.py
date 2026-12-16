@@ -61,7 +61,7 @@ northwoodfresh_sales["revenue"] = revenues
 #Verification
 print(f"\nShape: {northwoodfresh_sales.shape}")
 print(f"\nColumn types:\n{northwoodfresh_sales.dtypes}")
-print(f"Average sales Northeast:{northwoodfresh_sales.loc[northwoodfresh_sales['region']=='Southeast','revenue'].mean().round(2)}")
+print(f"Average sales Northeast:{northwoodfresh_sales.loc[northwoodfresh_sales['region']=='Northeast','revenue'].mean().round(2)}")
 print(f"Average sales Midwest:{northwoodfresh_sales.loc[northwoodfresh_sales['region']=='Midwest','revenue'].mean().round(2)}")
 print(f"Average sales West:{northwoodfresh_sales.loc[northwoodfresh_sales['region']=='West','revenue'].mean().round(2)}")
 southeast_sales_revenue1=northwoodfresh_sales.loc[((northwoodfresh_sales['region']=='Southeast') & (northwoodfresh_sales['month']<=6)),'revenue'].mean()

@@ -58,7 +58,7 @@ The dataset contains monthly revenue observations for four business regions:
 
 - Northeast
 - Midwest
-- South
+- West
 - Southeast
 
 ### Variables
