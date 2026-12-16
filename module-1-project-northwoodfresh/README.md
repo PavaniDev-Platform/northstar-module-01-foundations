@@ -187,7 +187,7 @@ Statistical Calculation Results:
 - Mean difference: $98887.74
 - 95% Confidence Interval for the difference in means: \[$74410.93, $123364.55]
 - t-statistic: 7.92
-- p-value: 0.00
+- &#x20;p-value:0.000014
 
 ---
 
